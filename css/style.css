@@ -1,0 +1,37 @@
+.parent{
+    background: gold;
+    padding: 10px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: flex-start;
+    align-items: stretch;
+}
+.parent div{
+    padding: 10px;
+    margin: 10px;
+}
+.a1{
+    background: rgb(190, 21, 126);
+    
+   
+}
+.a2{
+    background: rgb(21, 52, 190);
+    height: 100px;
+    width:10px;
+}
+.a3{
+    background: rgb(21, 142, 190);
+    padding: 10px;
+    margin:10px;
+}
+.a4{
+    background: rgb(99, 75, 187);
+    padding: 10px;
+    margin:10px;
+}
+.a5{
+    background: rgb(73, 63, 69);
+    padding: 10px;
+    margin:10px;
+}
